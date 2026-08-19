@@ -1,3 +1,5 @@
+
+
 # BareOS Backup System
 see also: [BareOS Manual](http://doc.bareos.org/master/html/bareos-manual-main-reference.html#InstallChapter)
 
@@ -98,7 +100,7 @@ EOF
 Changing the default Client-/Director-/Monitor-Name from `bareos` to `[Server-hostname]-dir|sd|fd`
 ```
 SERVER=`hostname`
-cd /etc/baros
+cd /etc/bareos
 for i in `grep bareos-fd -lr * `; do sed -i s/bareos-fd/$SERVER-fd/g $i; done
 for i in `grep bareos-dir -lr * `; do sed -i s/bareos-dir/$SERVER-dir/g $i; done
 for i in `grep bareos-mon -lr * `; do sed -i s/bareos-mon/$SERVER-mon/g $i; done
